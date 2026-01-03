@@ -1,0 +1,16 @@
+D:\study-c#\BaiTapWinform\bin\Debug\net10.0-windows\BaiTapWinform.exe
+D:\study-c#\BaiTapWinform\bin\Debug\net10.0-windows\BaiTapWinform.deps.json
+D:\study-c#\BaiTapWinform\bin\Debug\net10.0-windows\BaiTapWinform.runtimeconfig.json
+D:\study-c#\BaiTapWinform\bin\Debug\net10.0-windows\BaiTapWinform.dll
+D:\study-c#\BaiTapWinform\bin\Debug\net10.0-windows\BaiTapWinform.pdb
+D:\study-c#\BaiTapWinform\obj\Debug\net10.0-windows\BaiTapWinform.Form1.resources
+D:\study-c#\BaiTapWinform\obj\Debug\net10.0-windows\BaiTapWinform.csproj.GenerateResource.cache
+D:\study-c#\BaiTapWinform\obj\Debug\net10.0-windows\BaiTapWinform.GeneratedMSBuildEditorConfig.editorconfig
+D:\study-c#\BaiTapWinform\obj\Debug\net10.0-windows\BaiTapWinform.AssemblyInfoInputs.cache
+D:\study-c#\BaiTapWinform\obj\Debug\net10.0-windows\BaiTapWinform.AssemblyInfo.cs
+D:\study-c#\BaiTapWinform\obj\Debug\net10.0-windows\BaiTapWinform.csproj.CoreCompileInputs.cache
+D:\study-c#\BaiTapWinform\obj\Debug\net10.0-windows\BaiTapWinform.dll
+D:\study-c#\BaiTapWinform\obj\Debug\net10.0-windows\refint\BaiTapWinform.dll
+D:\study-c#\BaiTapWinform\obj\Debug\net10.0-windows\BaiTapWinform.pdb
+D:\study-c#\BaiTapWinform\obj\Debug\net10.0-windows\BaiTapWinform.genruntimeconfig.cache
+D:\study-c#\BaiTapWinform\obj\Debug\net10.0-windows\ref\BaiTapWinform.dll

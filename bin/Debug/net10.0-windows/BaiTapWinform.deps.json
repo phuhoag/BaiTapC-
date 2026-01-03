@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "BaiTapWinform/1.0.0": {
+        "runtime": {
+          "BaiTapWinform.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "BaiTapWinform/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
